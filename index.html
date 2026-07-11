@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="探索地中海飲食的美味與健康——了解核心食材、營養哲學，以及五道經典地中海食譜。">
+    <title>地中海飲食指南 — 食材與食譜</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">🫒 地中海飲食</a>
+            <ul class="nav-links">
+                <li><a href="#about">關於</a></li>
+                <li><a href="#ingredients">食材</a></li>
+                <li><a href="#recipes">食譜</a></li>
+                <li><a href="#benefits">益處</a></li>
+            </ul>
+            <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="開啟選單">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tagline">源自陽光海岸的健康飲食</p>
+            <h1>地中海飲食指南</h1>
+            <p class="hero-description">
+                地中海飲食被聯合國教科文組織列為人類非物質文化遺產，<br>
+                是全球公認最健康的飲食模式之一。
+            </p>
+            <p class="hero-editor">編輯：張康維</p>
+            <div class="hero-cta">
+                <a href="#ingredients" class="btn btn-primary">探索食材</a>
+                <a href="#recipes" class="btn btn-secondary">瀏覽食譜</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="2000">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">年歷史傳承</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="16">0</span>
+                    <span class="stat-label">個沿岸國家</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-target="30">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">降低心血管風險</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下滑動</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">什麼是地中海飲食</span>
+                <h2>來自陽光與海洋的智慧</h2>
+                <p class="section-description">
+                    地中海飲食並非一種嚴格的節食計劃，而是一種以植物性食物為基礎、
+                    強調新鮮天然食材的生活方式。它起源於希臘、義大利南部及西班牙等
+                    地中海沿岸地區的傳統飲食文化。
+                </p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-up">
+                    <div class="about-icon">🌿</div>
+                    <h3>植物為主</h3>
+                    <p>以蔬果、全穀物、豆類、堅果和種子為飲食基礎，提供豐富的膳食纖維與抗氧化物質。</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-delay="100">
+                    <div class="about-icon">🫒</div>
+                    <h3>優質油脂</h3>
+                    <p>以特級初榨橄欖油作為主要脂肪來源，富含單元不飽和脂肪酸，有助於心血管健康。</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-delay="200">
+                    <div class="about-icon">🐟</div>
+                    <h3>海鮮優先</h3>
+                    <p>適量食用魚類和海鮮，提供優質蛋白質及 Omega-3 脂肪酸，減少紅肉攝取。</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-delay="300">
+                    <div class="about-icon">🍷</div>
+                    <h3>適度享受</h3>
+                    <p>用餐是社交活動，強調與家人朋友共享美食的愉悅，適量飲用紅酒佐餐。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section id="ingredients" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">核心食材</span>
+                <h2>地中海飲食的基石</h2>
+                <p class="section-description">
+                    認識地中海飲食中不可或缺的食材類別，<br>
+                    每一種都承載著千年的飲食智慧。
+                </p>
+            </div>
+            <div class="ingredients-showcase">
+                <div class="ingredient-image-container">
+                    <img src="images/ingredients.png" alt="地中海飲食核心食材一覽" class="ingredients-hero-img" loading="lazy">
+                </div>
+            </div>
+            <div class="ingredients-grid">
+                <div class="ingredient-card" data-aos="zoom-in">
+                    <div class="ingredient-emoji">🫒</div>
+                    <h3>橄欖油</h3>
+                    <p>地中海飲食的靈魂，富含多酚與維生素E。選擇特級初榨橄欖油，用於涼拌、烹調與沾醬。</p>
+                    <ul class="ingredient-list">
+                        <li>特級初榨橄欖油</li>
+                        <li>橄欖果實</li>
+                        <li>橄欖醬</li>
+                    </ul>
+                </div>
+                <div class="ingredient-card" data-aos="zoom-in" data-delay="50">
+                    <div class="ingredient-emoji">🥬</div>
+                    <h3>蔬菜水果</h3>
+                    <p>大量的新鮮蔬果是每餐必備，提供維生素、礦物質和天然抗氧化劑。</p>
+                    <ul class="ingredient-list">
+                        <li>番茄、甜椒、茄子</li>
+                        <li>菠菜、芝麻葉</li>
+                        <li>檸檬、無花果、葡萄</li>
+                    </ul>
+                </div>
+                <div class="ingredient-card" data-aos="zoom-in" data-delay="100">
+                    <div class="ingredient-emoji">🌾</div>
+                    <h3>全穀物</h3>
+                    <p>提供持久能量與膳食纖維，選擇最少加工的全穀物製品。</p>
+                    <ul class="ingredient-list">
+                        <li>全麥麵包、義大利麵</li>
+                        <li>燕麥、大麥</li>
+                        <li>庫斯庫斯、布格麥</li>
+                    </ul>
+                </div>
+                <div class="ingredient-card" data-aos="zoom-in" data-delay="150">
+                    <div class="ingredient-emoji">🐟</div>
+                    <h3>魚類海鮮</h3>
+                    <p>每週至少食用兩次，提供優質蛋白質和心臟保護性的 Omega-3 脂肪酸。</p>
+                    <ul class="ingredient-list">
+                        <li>鮭魚、鯖魚、沙丁魚</li>
+                        <li>蝦、花枝、蛤蜊</li>
+                        <li>鱸魚、鯛魚</li>
+                    </ul>
+                </div>
+                <div class="ingredient-card" data-aos="zoom-in" data-delay="200">
+                    <div class="ingredient-emoji">🥜</div>
+                    <h3>堅果與豆類</h3>
+                    <p>植物性蛋白質的重要來源，同時提供健康脂肪和多種微量營養素。</p>
+                    <ul class="ingredient-list">
+                        <li>杏仁、核桃、松子</li>
+                        <li>鷹嘴豆、扁豆</li>
+                        <li>白腰豆、蠶豆</li>
+                    </ul>
+                </div>
+                <div class="ingredient-card" data-aos="zoom-in" data-delay="250">
+                    <div class="ingredient-emoji">🧀</div>
+                    <h3>乳製品與香料</h3>
+                    <p>適量的乳製品搭配大量天然香草香料，減少鹽的使用又增添風味。</p>
+                    <ul class="ingredient-list">
+                        <li>菲達起司、優格</li>
+                        <li>迷迭香、奧勒岡</li>
+                        <li>大蒜、羅勒、百里香</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipes Section -->
+    <section id="recipes" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">經典食譜</span>
+                <h2>五道地中海美味</h2>
+                <p class="section-description">
+                    從清爽的沙拉到豐盛的主菜，每一道都展現了<br>
+                    地中海飲食簡單卻美味的精髓。
+                </p>
+            </div>
+
+            <!-- Recipe 1 -->
+            <div class="recipe-card" data-aos="fade-up">
+                <div class="recipe-image">
+                    <img src="images/greek-salad.png" alt="經典希臘沙拉" loading="lazy">
+                    <div class="recipe-badge">
+                        <span class="badge-type">🥗 沙拉</span>
+                        <span class="badge-time">⏱ 15 分鐘</span>
+                    </div>
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-number">01</span>
+                    <h3>經典希臘沙拉 <span class="recipe-name-en">Horiatiki Salata</span></h3>
+                    <p class="recipe-intro">
+                        希臘沙拉是地中海飲食的代表作，以最新鮮的食材組合，展現食物原始的美味。
+                        不同於一般沙拉，正宗希臘沙拉不使用萵苣，而是讓番茄、黃瓜和菲達起司當主角。
+                    </p>
+                    <div class="recipe-details">
+                        <div class="recipe-ingredients">
+                            <h4>🧾 食材（2人份）</h4>
+                            <ul>
+                                <li>牛番茄 2 顆，切大塊</li>
+                                <li>小黃瓜 1 條，切厚片</li>
+                                <li>紅洋蔥 半顆，切薄環</li>
+                                <li>卡拉瑪塔橄欖 12 顆</li>
+                                <li>菲達起司 100g，切大塊</li>
+                                <li>特級初榨橄欖油 3 大匙</li>
+                                <li>紅酒醋 1 大匙</li>
+                                <li>乾燥奧勒岡 適量</li>
+                                <li>海鹽、黑胡椒 適量</li>
+                            </ul>
+                        </div>
+                        <div class="recipe-steps">
+                            <h4>👨‍🍳 做法</h4>
+                            <ol>
+                                <li>將番茄切成大塊，小黃瓜切成厚片，紅洋蔥切成薄環狀。</li>
+                                <li>將切好的蔬菜放入大碗中，加入卡拉瑪塔橄欖。</li>
+                                <li>淋上特級初榨橄欖油和紅酒醋，撒上海鹽與黑胡椒調味。</li>
+                                <li>輕輕拌勻後，將大塊菲達起司放在最上方。</li>
+                                <li>撒上乾燥奧勒岡，再淋少許橄欖油即可上桌。</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="recipe-tip">
+                        <strong>💡 小秘訣：</strong>所有食材務必使用室溫狀態，風味最佳。橄欖油品質決定這道菜的靈魂。
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe 2 -->
+            <div class="recipe-card recipe-card-reverse" data-aos="fade-up">
+                <div class="recipe-image">
+                    <img src="images/grilled-salmon.png" alt="香烤鮭魚佐檸檬香草" loading="lazy">
+                    <div class="recipe-badge">
+                        <span class="badge-type">🐟 主菜</span>
+                        <span class="badge-time">⏱ 25 分鐘</span>
+                    </div>
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-number">02</span>
+                    <h3>香烤鮭魚佐檸檬香草 <span class="recipe-name-en">Grilled Salmon</span></h3>
+                    <p class="recipe-intro">
+                        鮭魚富含 Omega-3 脂肪酸，是地中海飲食中最受推崇的蛋白質來源之一。
+                        簡單的香草與檸檬調味，讓魚肉的鮮美完全綻放。
+                    </p>
+                    <div class="recipe-details">
+                        <div class="recipe-ingredients">
+                            <h4>🧾 食材（2人份）</h4>
+                            <ul>
+                                <li>鮭魚排 2 片（約 200g/片）</li>
+                                <li>檸檬 1 顆（半顆擠汁，半顆切片）</li>
+                                <li>新鮮時蘿 2 小枝</li>
+                                <li>新鮮巴西里 適量</li>
+                                <li>蒜頭 2 瓣，切末</li>
+                                <li>特級初榨橄欖油 2 大匙</li>
+                                <li>酸豆 1 小匙</li>
+                                <li>海鹽、黑胡椒 適量</li>
+                            </ul>
+                        </div>
+                        <div class="recipe-steps">
+                            <h4>👨‍🍳 做法</h4>
+                            <ol>
+                                <li>烤箱預熱至 200°C。鮭魚排以廚房紙巾擦乾水分。</li>
+                                <li>混合橄欖油、檸檬汁、蒜末、鹽和黑胡椒，均勻塗抹在鮭魚表面。</li>
+                                <li>將鮭魚放在鋪好烘焙紙的烤盤上，放上檸檬片和時蘿。</li>
+                                <li>放入烤箱烤 12-15 分鐘，至魚肉呈不透明粉紅色。</li>
+                                <li>取出後撒上酸豆和新鮮巴西里，搭配額外的檸檬角上桌。</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="recipe-tip">
+                        <strong>💡 小秘訣：</strong>不要過度烹調！鮭魚中心微帶半透明是最佳狀態，口感最嫩。
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe 3 -->
+            <div class="recipe-card" data-aos="fade-up">
+                <div class="recipe-image">
+                    <img src="images/ratatouille.png" alt="普羅旺斯燉蔬菜" loading="lazy">
+                    <div class="recipe-badge">
+                        <span class="badge-type">🍲 燉菜</span>
+                        <span class="badge-time">⏱ 45 分鐘</span>
+                    </div>
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-number">03</span>
+                    <h3>普羅旺斯燉蔬菜 <span class="recipe-name-en">Ratatouille</span></h3>
+                    <p class="recipe-intro">
+                        這道法國南部的經典燉菜完美體現了地中海飲食「以蔬菜為主角」的精神。
+                        色彩繽紛的時令蔬菜在橄欖油和香草中慢燉，釋放出層次豐富的風味。
+                    </p>
+                    <div class="recipe-details">
+                        <div class="recipe-ingredients">
+                            <h4>🧾 食材（4人份）</h4>
+                            <ul>
+                                <li>茄子 1 條，切丁</li>
+                                <li>櫛瓜 1 條，切丁</li>
+                                <li>紅甜椒 1 顆，切丁</li>
+                                <li>黃甜椒 1 顆，切丁</li>
+                                <li>牛番茄 3 顆，切丁</li>
+                                <li>洋蔥 1 顆，切丁</li>
+                                <li>蒜頭 3 瓣，切末</li>
+                                <li>番茄糊 2 大匙</li>
+                                <li>特級初榨橄欖油 4 大匙</li>
+                                <li>新鮮羅勒葉 一小把</li>
+                                <li>百里香、迷迭香 各 1 小枝</li>
+                                <li>海鹽、黑胡椒 適量</li>
+                            </ul>
+                        </div>
+                        <div class="recipe-steps">
+                            <h4>👨‍🍳 做法</h4>
+                            <ol>
+                                <li>大鍋中以中火加熱 2 大匙橄欖油，先將茄子丁煎至微焦取出備用。</li>
+                                <li>再加 1 大匙橄欖油，炒香洋蔥和蒜末約 3 分鐘。</li>
+                                <li>加入甜椒丁拌炒 5 分鐘，再加入櫛瓜丁續炒 3 分鐘。</li>
+                                <li>放入番茄丁和番茄糊，加入百里香與迷迭香，轉小火燉煮 20 分鐘。</li>
+                                <li>將煎好的茄子放回鍋中，再燉 10 分鐘。以鹽和黑胡椒調味。</li>
+                                <li>關火後淋上剩餘的橄欖油，撒上新鮮羅勒葉即可上桌。</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="recipe-tip">
+                        <strong>💡 小秘訣：</strong>放置隔夜後風味更佳！可搭配烤全麥麵包或庫斯庫斯享用。
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe 4 -->
+            <div class="recipe-card recipe-card-reverse" data-aos="fade-up">
+                <div class="recipe-image">
+                    <img src="images/chickpea-salad.png" alt="地中海鷹嘴豆沙拉" loading="lazy">
+                    <div class="recipe-badge">
+                        <span class="badge-type">🥗 沙拉</span>
+                        <span class="badge-time">⏱ 20 分鐘</span>
+                    </div>
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-number">04</span>
+                    <h3>地中海鷹嘴豆沙拉 <span class="recipe-name-en">Mediterranean Chickpea Salad</span></h3>
+                    <p class="recipe-intro">
+                        鷹嘴豆是地中海地區最古老的食材之一，富含植物性蛋白質與膳食纖維。
+                        這道沙拉色彩繽紛、營養均衡，是完美的輕食午餐或配菜選擇。
+                    </p>
+                    <div class="recipe-details">
+                        <div class="recipe-ingredients">
+                            <h4>🧾 食材（3人份）</h4>
+                            <ul>
+                                <li>鷹嘴豆罐頭 1 罐（400g），瀝乾沖洗</li>
+                                <li>小番茄 10 顆，對半切</li>
+                                <li>小黃瓜 半條，切丁</li>
+                                <li>紅洋蔥 1/4 顆，切細末</li>
+                                <li>新鮮巴西里 一小把，切碎</li>
+                                <li>菲達起司 50g，捏碎</li>
+                                <li>特級初榨橄欖油 3 大匙</li>
+                                <li>檸檬汁 2 大匙</li>
+                                <li>小茴香粉 1/2 小匙</li>
+                                <li>海鹽、黑胡椒 適量</li>
+                            </ul>
+                        </div>
+                        <div class="recipe-steps">
+                            <h4>👨‍🍳 做法</h4>
+                            <ol>
+                                <li>將瀝乾的鷹嘴豆、小番茄、黃瓜丁和紅洋蔥末放入大碗中。</li>
+                                <li>在小碗中混合橄欖油、檸檬汁、小茴香粉、鹽和黑胡椒，攪拌成醬汁。</li>
+                                <li>將醬汁淋在沙拉上，輕輕拌勻。</li>
+                                <li>加入切碎的巴西里拌勻。</li>
+                                <li>最後撒上捏碎的菲達起司，即可享用。</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="recipe-tip">
+                        <strong>💡 小秘訣：</strong>可提前製作醬汁，食用前再拌入，口感更清爽。加入少許紅椒粉增添色澤。
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe 5 -->
+            <div class="recipe-card" data-aos="fade-up">
+                <div class="recipe-image">
+                    <img src="images/garlic-shrimp.png" alt="蒜香橄欖油鮮蝦" loading="lazy">
+                    <div class="recipe-badge">
+                        <span class="badge-type">🦐 主菜</span>
+                        <span class="badge-time">⏱ 15 分鐘</span>
+                    </div>
+                </div>
+                <div class="recipe-content">
+                    <span class="recipe-number">05</span>
+                    <h3>蒜香橄欖油鮮蝦 <span class="recipe-name-en">Gambas al Ajillo</span></h3>
+                    <p class="recipe-intro">
+                        源自西班牙的經典 Tapas，這道菜展現了地中海料理「少即是多」的哲學——
+                        只需最好的橄欖油、新鮮大蒜和肥美鮮蝦，便能創造令人難忘的美味。
+                    </p>
+                    <div class="recipe-details">
+                        <div class="recipe-ingredients">
+                            <h4>🧾 食材（2人份）</h4>
+                            <ul>
+                                <li>大蝦 300g，去殼留尾</li>
+                                <li>蒜頭 6 瓣，切薄片</li>
+                                <li>乾辣椒 1-2 條，去籽切段</li>
+                                <li>特級初榨橄欖油 80ml</li>
+                                <li>新鮮巴西里 適量，切碎</li>
+                                <li>檸檬 半顆</li>
+                                <li>煙燻紅椒粉 1/4 小匙</li>
+                                <li>海鹽 適量</li>
+                            </ul>
+                        </div>
+                        <div class="recipe-steps">
+                            <h4>👨‍🍳 做法</h4>
+                            <ol>
+                                <li>蝦子去殼去腸泥，用紙巾擦乾，撒上少許鹽。</li>
+                                <li>在小鑄鐵鍋或厚底平底鍋中，以中火加熱橄欖油。</li>
+                                <li>放入蒜片和乾辣椒，小火慢煎至蒜片邊緣微微金黃（約 2 分鐘）。</li>
+                                <li>轉大火放入蝦子，每面煎約 1.5-2 分鐘至蝦子變粉紅色。</li>
+                                <li>撒上煙燻紅椒粉、新鮮巴西里，擠上檸檬汁，趁熱上桌。</li>
+                            </ol>
+                        </div>
+                    </div>
+                    <div class="recipe-tip">
+                        <strong>💡 小秘訣：</strong>搭配烤得酥脆的麵包，用來沾取鍋底的蒜香橄欖油，是最道地的吃法！
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">健康益處</span>
+                <h2>為什麼選擇地中海飲食</h2>
+                <p class="section-description">
+                    經過數十年的科學研究證實，地中海飲食帶來多方面的健康益處。
+                </p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card" data-aos="fade-up">
+                    <div class="benefit-icon">❤️</div>
+                    <h3>心血管保護</h3>
+                    <p>研究顯示可降低 30% 心臟病和中風的風險，有效降低壞膽固醇與血壓。</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-delay="100">
+                    <div class="benefit-icon">🧠</div>
+                    <h3>認知功能</h3>
+                    <p>有助於延緩認知衰退，降低阿茲海默症與失智症的風險，保持大腦活力。</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-delay="200">
+                    <div class="benefit-icon">⚖️</div>
+                    <h3>體重管理</h3>
+                    <p>豐富的膳食纖維和健康脂肪帶來長時間的飽足感，自然地控制體重。</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-delay="300">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>抗發炎</h3>
+                    <p>橄欖油、魚油和蔬果中的抗氧化物質有助於減少體內慢性發炎反應。</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-delay="400">
+                    <div class="benefit-icon">🩺</div>
+                    <h3>降低糖尿病風險</h3>
+                    <p>全穀物和豆類提供的低升糖指數碳水化合物，有助於穩定血糖水平。</p>
+                </div>
+                <div class="benefit-card" data-aos="fade-up" data-delay="500">
+                    <div class="benefit-icon">😊</div>
+                    <h3>心理健康</h3>
+                    <p>研究表明地中海飲食與較低的憂鬱症風險相關，Omega-3 有助於情緒調節。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>🫒 地中海飲食指南</h3>
+                    <p>擁抱來自陽光海岸的健康飲食哲學，<br>讓每一餐都成為對身體的禮物。</p>
+                </div>
+                <div class="footer-links">
+                    <h4>快速導航</h4>
+                    <ul>
+                        <li><a href="#about">關於地中海飲食</a></li>
+                        <li><a href="#ingredients">核心食材</a></li>
+                        <li><a href="#recipes">經典食譜</a></li>
+                        <li><a href="#benefits">健康益處</a></li>
+                    </ul>
+                </div>
+                <div class="footer-quote">
+                    <h4>飲食名言</h4>
+                    <blockquote>
+                        「讓食物成為你的藥物，讓藥物成為你的食物。」
+                        <cite>— 希波克拉底</cite>
+                    </blockquote>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 地中海飲食指南。以愛與橄欖油製作 🫒</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
